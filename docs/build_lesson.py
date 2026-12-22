@@ -1,9 +1,9 @@
-﻿"""Build the RAG classroom deck."""
+"""Build the RAG classroom deck."""
 import argparse
 from pathlib import Path
 
 from build_and_copy import copy_for_publish
-from deck_engine import Deck, flow, grid, line
+from deck_engine import Deck, flow, line
 
 CHAPTERS = {
     "intro": "01 · 완성 화면부터 보기",
@@ -51,4 +51,3 @@ if __name__ == "__main__":
     args=parser.parse_args()
     build(args.output)
     copy_for_publish(args.output,args.publish_dir)
-

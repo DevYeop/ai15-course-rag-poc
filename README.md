@@ -1,4 +1,4 @@
-﻿# 강의자료 Q&A · RAG 실습
+# 강의자료 Q&A · RAG 실습
 
 강의자료에 질문하면 답변과 출처가 나오는 PoC입니다. 검색 결과와 답변을 함께 보면서 오류가 생긴 단계를 찾습니다.
 
@@ -24,7 +24,7 @@ Python 3.11 이상을 사용합니다. 기본 데모는 API 키 없이 합성 �
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python -m pip install -r requirements.txt -r requirements-streamlit.txt
 .\.venv\Scripts\python -m uvicorn app:app --port 8000
 ```
 
@@ -34,7 +34,7 @@ python -m venv .venv
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt -r requirements-streamlit.txt
 .venv/bin/python -m uvicorn app:app --port 8000
 ```
 
@@ -49,4 +49,3 @@ Swagger는 [localhost:8000/docs](http://127.0.0.1:8000/docs)에서 열고, 평�
 3. FastAPI를 Vercel에 배포하고 Streamlit의 `API_BASE_URL`을 배포 주소로 바꿉니다. Streamlit 서버에는 백엔드 접근 키를 설정합니다.
 
 OpenAI·Anthropic·Neon 연결 정보는 서버 설정에서 관리합니다.
-

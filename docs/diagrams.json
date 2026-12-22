@@ -1,0 +1,72 @@
+﻿[
+  [
+    "overview",
+    "전체흐름",
+    "문서가 답변이 되기까지"
+  ],
+  [
+    "overview",
+    "프론트백엔드",
+    "Streamlit과 FastAPI"
+  ],
+  [
+    "ingest",
+    "OCR와청킹",
+    "스캔 PDF에서 검색할 문서 조각으로"
+  ],
+  [
+    "ingest",
+    "임베딩",
+    "질문과 문서를 같은 모델로 임베딩"
+  ],
+  [
+    "ingest",
+    "PostgreSQL",
+    "PostgreSQL에 저장되는 한 행"
+  ],
+  [
+    "ingest",
+    "Neon",
+    "FastAPI가 Neon PostgreSQL에 접속"
+  ],
+  [
+    "ingest",
+    "pgvector",
+    "pgvector로 가까운 문서 조각 찾기"
+  ],
+  [
+    "agent",
+    "RAG와노드",
+    "검색 → 답변 → 근거 확인"
+  ],
+  [
+    "agent",
+    "LangGraph",
+    "LangGraph로 옮기는 확장 실습"
+  ],
+  [
+    "agent",
+    "도구호출",
+    "모델이 검색을 요청하는 확장 실습"
+  ],
+  [
+    "agent",
+    "메모리",
+    "새 채팅에서 복습 기록을 읽는 확장 실습"
+  ],
+  [
+    "ops",
+    "트레이싱",
+    "트레이싱으로 실패한 단계 찾기"
+  ],
+  [
+    "ops",
+    "Eval",
+    "같은 질문으로 수정 전후 비교"
+  ],
+  [
+    "ops",
+    "배포",
+    "Streamlit · Vercel · Neon 연결"
+  ]
+]

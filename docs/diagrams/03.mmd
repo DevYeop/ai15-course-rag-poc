@@ -1,0 +1,20 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#1d3552'
+    primaryTextColor: '#f1f6ff'
+    primaryBorderColor: '#80b4ed'
+    lineColor: '#9eb4cc'
+    fontSize: '23px'
+    clusterBkg: '#101a29'
+    edgeLabelBackground: '#172336'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 40
+    rankSpacing: 70
+---
+flowchart LR
+    A[스캔 PDF] --> B[OpenAI · 글자 읽기] --> C[페이지별 텍스트]
+    C --> D[문서 조각 1 · 2쪽]
+    C --> E[문서 조각 2 · 2쪽]

@@ -1,0 +1,21 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#1d3552'
+    primaryTextColor: '#f1f6ff'
+    primaryBorderColor: '#80b4ed'
+    lineColor: '#9eb4cc'
+    fontSize: '23px'
+    clusterBkg: '#101a29'
+    edgeLabelBackground: '#172336'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 40
+    rankSpacing: 70
+---
+flowchart LR
+    A[질문과 기대 출처] --> B[수정 전 실행] --> C[통과 여부 기록]
+    A --> D[수정 후 실행] --> E[통과 여부 기록]
+    C --> F[같은 질문의 결과 비교]
+    E --> F

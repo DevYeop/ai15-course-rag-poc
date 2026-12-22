@@ -3,6 +3,8 @@
 강의자료에 질문하면 답변과 출처가 나오는 PoC입니다. 검색 결과와 답변을 함께 보면서 오류가 생긴 단계를 찾습니다.
 
 - [교안과 Mermaid 원본](docs/)
+- [장표별 Mermaid 원본](docs/diagrams/)
+- [Vercel API 문서](https://ai15-course-rag-poc.vercel.app/docs)
 - [개념별 장표](docs/lesson.html)
 
 ## 구성

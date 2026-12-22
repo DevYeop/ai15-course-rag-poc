@@ -1,0 +1,21 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#1d3552'
+    primaryTextColor: '#f1f6ff'
+    primaryBorderColor: '#80b4ed'
+    lineColor: '#9eb4cc'
+    fontSize: '23px'
+    clusterBkg: '#101a29'
+    edgeLabelBackground: '#172336'
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 40
+    rankSpacing: 70
+---
+flowchart LR
+    A[채팅 1 · Eval 복습 기억해줘] --> B[Claude Memory Tool]
+    B --> C[(Neon · 개인 복습 기록)]
+    D[채팅 2 · 뭘 복습하지?] --> E[기록 읽기] --> C
+    C --> F[Eval을 복습해요]

@@ -6,7 +6,7 @@ from secrets import compare_digest
 from typing import Annotated
 
 from fastapi import FastAPI, Header, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, RedirectResponse
 import httpx
 from openai import OpenAIError
 import psycopg
@@ -22,9 +22,9 @@ class Question(BaseModel):
     provider: Provider | None = None
 
 
-@app.get("/")
+@app.get("/", include_in_schema=False)
 def index():
-    return {"service": "course-rag", "docs": "/docs", "health": "/health", "lesson": "/lesson"}
+    return RedirectResponse(os.getenv("STREAMLIT_URL") or "/lesson")
 
 
 @app.get("/health")
